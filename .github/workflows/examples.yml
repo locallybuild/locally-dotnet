@@ -66,7 +66,7 @@ jobs:
           RUNTIME: ${{ matrix.runtime }}
         run: echo "LOCALLY_CONTAINER_RUNTIME=$RUNTIME" >> "$GITHUB_ENV"
 
-      - uses: locallybuild/setup-locally@dc4fb46b46af5deded2a7e8ce1b6da7c337240f0 # v1.2.0
+      - uses: locallybuild/setup-locally@24c8399f9f28cd3cfd1c6063e5c4ead19f3c8d05 # v1.3.0
         with:
           team-uuid: ${{ vars.LOCALLY_TEAM_UUID }}
           plugins: custom
@@ -107,5 +107,5 @@ jobs:
           path: ${{ runner.temp }}/diagnostics
           if-no-files-found: ignore
 
-      - uses: locallybuild/setup-locally/teardown@dc4fb46b46af5deded2a7e8ce1b6da7c337240f0 # v1.2.0
+      - uses: locallybuild/setup-locally/teardown@24c8399f9f28cd3cfd1c6063e5c4ead19f3c8d05 # v1.3.0
         if: always()
